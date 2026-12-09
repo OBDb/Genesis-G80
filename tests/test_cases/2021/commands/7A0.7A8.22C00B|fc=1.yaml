@@ -22,6 +22,16 @@ test_cases:
     7A825FFFFAAAAAAAAAA
 - expected_values:
     G80_TP_FR: 0.4
+    G80_TT_RR: -48
+  response: |-
+    7A8102462C00BFFFFFF
+    7A82180000000000200
+    7A82200000002000000
+    7A8230002AE47010000
+    7A824FFFFFFFFFFFFFF
+    7A82593B9AAAAAAAAAA
+- expected_values:
+    G80_TP_FR: 0.4
     G80_TP_RL: 34.4
     G80_TT_RR: -48
   response: |-
