@@ -40,6 +40,19 @@ test_cases:
     7DE21A83B0100A93B01
     7DE2200AC3D01003535
 - expected_values:
+    G80_FL_TP: 2.3718
+    G80_FL_TT: 15
+    G80_FR_TP: 2.35801
+    G80_FR_TT: 16
+    G80_RL_TP: 2.35801
+    G80_RL_TT: 13
+    G80_RR_TP: 2.35801
+    G80_RR_TT: 13
+  response: |-
+    7DE10126106AC410100
+    7DE21AB420100AB3F01
+    7DE2200AB3F01003535
+- expected_values:
     G80_FL_TP: 2.52348
     G80_FL_TT: 21
     G80_FR_TP: 2.50969
